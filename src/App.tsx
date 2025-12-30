@@ -25,7 +25,7 @@ const App = () => (
     <TooltipProvider>
       <Toaster />
       <Sonner />
-      <BrowserRouter>
+      <BrowserRouter basename="/affaq_web">
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/services" element={<Services />} />
